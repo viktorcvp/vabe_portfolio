@@ -12,10 +12,6 @@
     <meta name="author" content="Виктор Савицкий">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#020617">
-
-    <meta name="keywords"
-        content="создание сайтов, разработка сайтов, заказать сайт, создание сайта под ключ, разработка сайта под ключ, создание сайтов в Беларуси, разработка сайтов в Беларуси, веб-разработчик Беларусь, создание сайтов удалённо, разработка сайтов удалённо, создание лендингов, разработка лендингов, заказать лендинг, лендинг под ключ, лендинг для бизнеса, лендинг для услуг, сайт-визитка, создание сайта-визитки, сайт для бизнеса, сайт для малого бизнеса, сайт для предпринимателя, сайт для частного специалиста, сайт для эксперта, сайт для психолога, создание сайта для психолога, сайт для нутрициолога, сайт для коуча, сайт для консультанта, сайт для тренера, сайт для преподавателя, сайт для самозанятого, сайт для услуг, сайт для привлечения клиентов, сайт для записи клиентов, сайт с формой заявки, адаптивный сайт, адаптивная верстка, HTML CSS разработка, Tailwind CSS, одностраничный сайт, создание одностраничного сайта, недорогой сайт, разработка сайта по доступной цене, сайт от 200 BYN">
-
     <link rel="canonical" href="https://viktorcvp.github.io/vabe_portfolio/">
 
     <!-- Favicon -->
@@ -288,7 +284,7 @@
                         <p><strong>Почему это выгодно:</strong></p>
 
                         <ul class="list-disc list-inside space-y-1">
-                            <li>Без сложных конструкторов и CMS — вы не платите аренду каждый месяц.</li>
+                            <li>Сайт размещается без обязательной ежемесячной подписки на конструктор.</li>
                             <li>Быстро и безопасно — без лишних технологий и баз данных.</li>
                             <li>Сайт полностью принадлежит вам — никаких скрытых платежей.</li>
                         </ul>
@@ -478,13 +474,37 @@
                         <li>✓ До 5 страниц</li>
                         <li>✓ Каталог услуг/товаров</li>
                         <li>✓ Расширенное SEO</li>
-                        <li>✓ Обучение управлению</li>
+                        <li>✓ Инструкция по обновлению материалов сайта (если предусмотрено самостоятельное редактирование)</li>
                         <li>✓ Срок: <span data-c="days_multi">5–7 дней</span></li>
                     </ul>
 
                     <a href="#contact" class="btn-ghost w-full text-center">Заказать</a>
                 </div>
+                <!-- Дополнительная услуга -->
+                <div class="card-glass p-8 flex flex-col">
+                    <h3 class="text-xl font-bold mb-3">
+                        Самостоятельное редактирование
+                    </h3>
 
+                    <p class="text-slate-400 mb-4">
+                        Дополнительная услуга: настраиваю удобный способ самостоятельного обновления материалов сайта без постоянного обращения к разработчику. Возможность и состав редактирования согласуем заранее.
+                    </p>
+
+                    <ul class="space-y-3 mb-6">
+                        <li>✓ Изменение текстов и заголовков</li>
+                        <li>✓ Обновление цен и описаний услуг</li>
+                        <li>✓ Изменение контактных данных</li>
+                        <li>✓ Управление с телефона или компьютера</li>
+                    </ul>
+
+                    <div class="text-sm text-slate-400 mb-4">
+                        Стоимость рассчитывается индивидуально
+                    </div>
+
+                    <a href="#contact" class="btn-primary">
+                        Узнать стоимость
+                    </a>
+                </div>
             </div>
         </div>
     </section>
@@ -496,9 +516,10 @@
             <h2 class="text-3xl sm:text-4xl font-bold mb-4">Посмотрите вживую</h2>
 
             <p class="text-slate-400 text-lg mb-8">
-                Вы больше не зависите от разработчика.<br>
-                Меняйте цены, тексты и контакты сами — с телефона, в пару кликов.
-                Видео покажет, как это просто.
+                Хотите самостоятельно управлять содержимым сайта?
+                Можно подключить дополнительную возможность редактирования:
+                меняйте цены, тексты и контакты сами — с телефона, в пару кликов.
+                Видео покажет, как это работает.
             </p>
 
             <div class="bg-white/5 rounded-2xl p-3 text-left">
@@ -787,18 +808,18 @@
                     <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
 
                     <div>
-                        <label class="label-field">Ваше имя</label>
-                        <input type="text" name="name" class="input-field" placeholder="Как к вам обращаться?" required>
+                        <label class="label-field" for="contact-name">Ваше имя</label>
+                        <input id="contact-name" type="text" name="name" autocomplete="name" class="input-field" placeholder="Как к вам обращаться?" required>
                     </div>
 
                     <div>
-                        <label class="label-field">Email или Telegram</label>
-                        <input type="text" name="contact" class="input-field" placeholder="Для связи" required>
+                        <label class="label-field" for="contact-detail">Email или Telegram</label>
+                        <input id="contact-detail" type="text" name="contact" autocomplete="email" class="input-field" placeholder="Для связи" required>
                     </div>
 
                     <div>
-                        <label class="label-field">Описание задачи</label>
-                        <textarea name="message" class="input-field" rows="4"
+                        <label class="label-field" for="contact-message">Описание задачи</label>
+                        <textarea id="contact-message" name="message" class="input-field" rows="4"
                             placeholder="Какой сайт нужен? Для какого бизнеса?" required></textarea>
                     </div>
 
@@ -902,13 +923,15 @@
 
             function apply(d) {
                 for (const k in d)
-                    document.querySelectorAll('[data-c="' + k + '"]').forEach(el => el.textContent = d[k]);
+                    document.querySelectorAll('[data-c]').forEach(el => {
+                        if (el.getAttribute('data-c') === k) el.textContent = d[k];
+                    });
             }
 
             function parse(t) {
                 const o = {};
 
-                t.trim().split('\n').forEach(r => {
+                t.trim().split(/\r?\n/).forEach(r => {
                     let i = r.indexOf('\t');
                     if (i < 0) i = r.indexOf(',');
 
@@ -938,7 +961,11 @@
                     if (!r.ok) throw 0;
                     return r.text();
                 })
-                .then(t => apply(parse(t)))
+                .then(t => {
+                    const data = parse(t);
+                    if (!Object.keys(data).length) throw new Error('Пустой ответ таблицы');
+                    apply(data);
+                })
                 .catch(fromJSON);
 
         })();
